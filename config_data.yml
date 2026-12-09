@@ -56,6 +56,9 @@ inputs:
       - SOURCE_DETAIL
     dsd: 'datastructure.xml'
     import_codes: true
+    indicator_id_map:
+     'SE_ADT_ACTS' : 4-4-1
+     ST_GDP_ZS: 8-8-1
   - class: InputYamlMeta
     path_pattern: custom-config/*-*.yml
     git: false
