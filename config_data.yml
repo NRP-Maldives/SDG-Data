@@ -43,10 +43,10 @@ inputs:
     # This describes the data files, relative to the "src_dir" indicated above.
     path_pattern: data/*-*.csv
 #  for data in local xml (SDMX) files 
-  - class: InputSdmxMl_StructureSpecific
-    source: /data/all.xml
+  - class: InputSdmxJson
+    source: data/*.csv
     dimension_map:
-      REF_AREA|[826]: ''
+      REF_AREA|[MV]: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
