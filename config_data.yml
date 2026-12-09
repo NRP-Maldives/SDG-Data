@@ -44,7 +44,7 @@ inputs:
     path_pattern: data/*-*.csv
 #  for data in local xml (SDMX) files 
   - class: InputSdmxJson
-    source: https://sdgdata.gov.uk/sdg-data/sdmx-global/all.xml
+    source: data/all.xml
     dimension_map:
       REF_AREA|[826]: ''
     drop_dimensions:
