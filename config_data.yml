@@ -54,7 +54,7 @@ inputs:
       - TIME_COVERAGE
       - COMMENT_OBS
       - SOURCE_DETAIL
-    dsd: 'DataStructure.xml'
+    dsd: https://registry.sdmx.org/sdmx/v2/structure/datastructure/IAEG-SDGs/SDG/+/?format=sdmx-2.1
     import_codes: true
   - class: InputYamlMeta
     path_pattern: custom-config/*-*.yml
