@@ -69,15 +69,15 @@ inputs:
     # dates for data files.
     git: true
     #  for local SDG word metadata files
-  - class: InputWordMeta
-    path_pattern: meta/*.docm
-    git: true
     # This specifies an alternate folder to look in for Git-versioned data files,
     # when calculating the "last updated" dates for data files. This defaults to
     # "data" (the folder where the data files actually exist.) Most sites will not
     # need to change this setting. It is intended for sites where the data needs
     # to be "built" before being processed by sdg-build.
     git_data_dir: data
+  - class: InputWordMeta
+    path_pattern: meta/*.docm
+    git: true
   - class: InputSdmxMeta
     meta_suffix: __GLOBAL
 
