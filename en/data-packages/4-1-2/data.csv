@@ -1,28 +1,28 @@
-Year,SEX,URBANISATION,EDUCATION_LEV,Value
-2022,,,ISCED11_1,99.49
-2022,,U,ISCED11_1,99.46
-2022,,R,ISCED11_1,99.51
-2022,,,ISCED11_2,97.77
-2022,,U,ISCED11_2,98.42
-2022,,R,ISCED11_2,97.08
-2022,,,ISCED11_3,54.14
-2022,,U,ISCED11_3,55.63
-2022,,R,ISCED11_3,52.89
-2022,F,,ISCED11_1,99.61
-2022,F,U,ISCED11_1,99.62
-2022,F,R,ISCED11_1,99.6
-2022,F,,ISCED11_2,98.44
-2022,F,U,ISCED11_2,99.07
-2022,F,R,ISCED11_2,97.64
-2022,F,,ISCED11_3,44.46
-2022,F,U,ISCED11_3,48.92
-2022,F,R,ISCED11_3,39.56
-2022,M,,ISCED11_1,99.39
-2022,M,U,ISCED11_1,99.32
-2022,M,R,ISCED11_1,99.44
-2022,M,,ISCED11_2,97.19
-2022,M,U,ISCED11_2,97.77
-2022,M,R,ISCED11_2,96.65
-2022,M,,ISCED11_3,59.93
-2022,M,U,ISCED11_3,60.71
-2022,M,R,ISCED11_3,59.38
+Year,Sex,Degree of urbanisation,Education level,Value
+2022,,,Primary education,99.49
+2022,,Urban,Primary education,99.46
+2022,,Rural,Primary education,99.51
+2022,,,Lower secondary education,97.77
+2022,,Urban,Lower secondary education,98.42
+2022,,Rural,Lower secondary education,97.08
+2022,,,Upper secondary education,54.14
+2022,,Urban,Upper secondary education,55.63
+2022,,Rural,Upper secondary education,52.89
+2022,Female,,Primary education,99.61
+2022,Female,Urban,Primary education,99.62
+2022,Female,Rural,Primary education,99.6
+2022,Female,,Lower secondary education,98.44
+2022,Female,Urban,Lower secondary education,99.07
+2022,Female,Rural,Lower secondary education,97.64
+2022,Female,,Upper secondary education,44.46
+2022,Female,Urban,Upper secondary education,48.92
+2022,Female,Rural,Upper secondary education,39.56
+2022,Male,,Primary education,99.39
+2022,Male,Urban,Primary education,99.32
+2022,Male,Rural,Primary education,99.44
+2022,Male,,Lower secondary education,97.19
+2022,Male,Urban,Lower secondary education,97.77
+2022,Male,Rural,Lower secondary education,96.65
+2022,Male,,Upper secondary education,59.93
+2022,Male,Urban,Upper secondary education,60.71
+2022,Male,Rural,Upper secondary education,59.38
