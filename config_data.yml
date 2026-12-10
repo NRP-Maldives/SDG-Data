@@ -39,14 +39,14 @@ src_dir: ''
 # folder. Further, each item can have any/all of the parameters that class uses.
 # The defaults below show what is used when this is omitted.
 inputs:
-  - class: InputCsvData
+ # - class: InputCsvData
     # This describes the data files, relative to the "src_dir" indicated above.
-    path_pattern: data/*-*.csv
+  #  path_pattern: data/*-*.csv
 #  for data in local xml (SDMX) files 
   - class: InputSdmxMl_Multiple
     path_pattern: 'data/*.xml'
     dimension_map:
-      REF_AREA|[MU]: ''
+      REF_AREA|[MV]: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
