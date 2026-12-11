@@ -99,7 +99,7 @@ translations:
   - class: TranslationInputYaml
     source: translations
   - class: TranslationInputSdmx
-    source: datastructure.xml
+    source: 'datastructure.xml'
 
 # Reporting status extra fields
 # -----------------------------
