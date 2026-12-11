@@ -12,22 +12,8 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer",
+            "type": "number",
             "title": "Year"
-          },
-          {
-            "name": "COMPOSITE_BREAKDOWN",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Non-communicable disease: Cardiovascular disease",
-                "Non-communicable disease: Cancer",
-                "Non-communicable disease: Diabetes",
-                "Non-communicable disease: Chronic respiratory disease",
-                ""
-              ]
-            },
-            "title": "Composite breakdown"
           },
           {
             "name": "Value",

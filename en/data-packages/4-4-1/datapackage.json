@@ -12,20 +12,8 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer",
+            "type": "number",
             "title": "Year"
-          },
-          {
-            "name": "AGE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "15 to 24 years old",
-                "15 years old and over",
-                ""
-              ]
-            },
-            "title": "Age"
           },
           {
             "name": "Value",

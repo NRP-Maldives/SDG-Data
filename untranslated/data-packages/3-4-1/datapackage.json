@@ -12,20 +12,7 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer"
-          },
-          {
-            "name": "COMPOSITE_BREAKDOWN",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "NCD_CARDIO",
-                "NCD_CNCR",
-                "NCD_DIABTS",
-                "NCD_CRESPD",
-                ""
-              ]
-            }
+            "type": "number"
           },
           {
             "name": "Value",
@@ -37,5 +24,5 @@
   ],
   "profile": "data-package",
   "name": "3-4-1",
-  "title": "Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease"
+  "title": "global_indicators.3-4-1-title"
 }
